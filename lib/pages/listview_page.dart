@@ -1,14 +1,14 @@
 import 'package:material_ui/material_ui.dart';
-import 'output_screen.dart';
+import 'output_page.dart';
 
-class ListViewScreen extends StatefulWidget {
-  const ListViewScreen({super.key});
+class ListViewPage extends StatefulWidget {
+  const ListViewPage({super.key});
 
   @override
-  State<ListViewScreen> createState() => _ListViewScreenState();
+  State<ListViewPage> createState() => _ListViewPageState();
 }
 
-class _ListViewScreenState extends State<ListViewScreen> {
+class _ListViewPageState extends State<ListViewPage> {
   final _formKey = GlobalKey<FormState>();
   final _fnameController = TextEditingController();
   final _lnameController = TextEditingController();
@@ -134,7 +134,7 @@ class _ListViewScreenState extends State<ListViewScreen> {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (context) => const OutputScreen(),
+                            builder: (context) => const OutputPage(),
                           ),
                         );
                       },

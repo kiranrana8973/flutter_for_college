@@ -1,11 +1,11 @@
 import 'package:material_ui/material_ui.dart';
-import 'listview_screen.dart';
-import 'gridview_screen.dart';
-import 'cardview_screen.dart';
-import 'stack_layout_screen.dart';
+import 'listview_page.dart';
+import 'gridview_page.dart';
+import 'cardview_page.dart';
+import 'stack_layout_page.dart';
 
-class DashboardScreen extends StatelessWidget {
-  const DashboardScreen({super.key});
+class DashboardPage extends StatelessWidget {
+  const DashboardPage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -57,7 +57,7 @@ class DashboardScreen extends StatelessWidget {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) => const ListViewScreen(),
+                              builder: (context) => const ListViewPage(),
                             ),
                           );
                         },
@@ -78,7 +78,7 @@ class DashboardScreen extends StatelessWidget {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) => const GridViewScreen(),
+                              builder: (context) => const GridViewPage(),
                             ),
                           );
                         },
@@ -99,7 +99,7 @@ class DashboardScreen extends StatelessWidget {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) => const CardViewScreen(),
+                              builder: (context) => const CardViewPage(),
                             ),
                           );
                         },
@@ -117,7 +117,7 @@ class DashboardScreen extends StatelessWidget {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) => const StackLayoutScreen(),
+                              builder: (context) => const StackLayoutPage(),
                             ),
                           );
                         },

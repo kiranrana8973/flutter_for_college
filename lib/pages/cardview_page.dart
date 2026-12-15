@@ -1,17 +1,20 @@
 import 'package:material_ui/material_ui.dart';
 
-class GridViewScreen extends StatelessWidget {
-  const GridViewScreen({super.key});
+class CardViewPage extends StatelessWidget {
+  const CardViewPage({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('GridView'),
+        title: const Text('CardView'),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: const Center(
-        child: Text('gridview', style: TextStyle(fontSize: 24)),
+        child: Text(
+          'cardview',
+          style: TextStyle(fontSize: 24),
+        ),
       ),
     );
   }
